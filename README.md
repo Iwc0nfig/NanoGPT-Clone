@@ -1,7 +1,7 @@
 # NanoGPT-Clone
 
 
-MyGpt is a **from-scratch implementation of a GPT-style language model** in Python.  
+NanoGPT-Clone is a **from-scratch implementation of a GPT-style language model** in Python.  
 The goal of this project is to learn and demonstrate the core building blocks behind large language models — tokenization, dataset preparation, transformer architecture, and text generation.
 
 ---
